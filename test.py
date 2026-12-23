@@ -1,1 +1,1 @@
-print('bulpu')
+print('bulpu'
